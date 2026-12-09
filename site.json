@@ -1,7 +1,7 @@
 {
-  "developerName": "Your Name",
-  "email": "your-email@gmail.com",
+  "developerName": "Curated Tools AI",
+  "email": "support@curatedtoolsai.com",
   "apps": [
-    { "name": "Color Sort Mania", "playUrl": "" }
+    { "name": "Sudoku 3D", "playUrl": "" }
   ]
 }
